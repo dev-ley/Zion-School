@@ -8,8 +8,8 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
 import "./globals.css";
 
-const SITE_URL = "https://zion-school-new.vercel.app/";
-const OG_IMAGE = "/og-image.png";
+const SITE_URL = "https://zion-school-psi.vercel.app";
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 const merriweather = Merriweather({
   variable: "--font-merriweather",
