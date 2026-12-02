@@ -21,7 +21,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.zionschool.com.br"),
+  metadataBase: new URL("https://zion-school-cpuq.vercel.app"),
 
   title: {
     default: "Zion School | Educação Cristã que Forma para a Vida",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Zion School | Educação Cristã que Forma para a Vida",
     description:
       "O futuro começa com princípios eternos. Conheça a proposta educacional da Zion School.",
-    url: "https://www.zionschool.com.br",
+    url: "https://zion-school-cpuq.vercel.app",
     siteName: "Zion School",
     images: [
       {
