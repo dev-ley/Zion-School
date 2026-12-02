@@ -69,7 +69,7 @@ export default function AboutSection() {
             {/* Faixa inferior */}
             <div className="absolute bottom-6 left-5 right-5 rounded-xl border border-white/20 bg-primary/90 p-5 text-white backdrop-blur-sm sm:left-8 sm:right-8">
               <p className="font-heading text-lg italic leading-relaxed sm:text-xl">
-                "O futuro começa com princípios eternos."
+                &quot;O futuro começa com princípios eternos.&quot;
               </p>
             </div>
           </div>

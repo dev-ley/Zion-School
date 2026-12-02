@@ -71,8 +71,8 @@ export default function PrinciplesSection() {
             {/* Referência bíblica */}
             <div className="mt-9 border-l-4 border-secondary pl-6">
               <p className="font-heading text-lg italic leading-8 text-white">
-                "Instrui o menino no caminho em que deve andar, e até quando
-                envelhecer não se desviará dele."
+                &quot;Instrui o menino no caminho em que deve andar, e até quando
+                envelhecer não se desviará dele.&quot;
               </p>
               <span className="mt-3 block text-xs font-bold uppercase tracking-widest text-accent-light">
                 Provérbios 22:6

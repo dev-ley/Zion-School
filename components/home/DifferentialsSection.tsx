@@ -148,7 +148,7 @@ export default function DifferentialsSection() {
           <span className="h-px w-10 bg-white/25" />
 
           <p className="font-heading text-sm italic text-white/80 sm:text-base">
-            "O futuro começa com princípios eternos."
+            &quot;O futuro começa com princípios eternos.&quot;
           </p>
 
           <span className="h-px w-10 bg-white/25" />

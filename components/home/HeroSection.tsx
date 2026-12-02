@@ -81,8 +81,8 @@ export default function HeroSection() {
           {/* Versículo */}
           <div className="mt-16 border-l-[3px] border-secondary pl-5 sm:mt-20">
             <p className="max-w-xl font-heading text-sm italic leading-7 text-white/90 sm:text-base">
-              "Antes, crescei na graça e no conhecimento de nosso Senhor e
-              Salvador Jesus Cristo."
+              &quot;Antes, crescei na graça e no conhecimento de nosso Senhor e
+              Salvador Jesus Cristo.&quot;
             </p>
 
             <span className="mt-2 block text-xs font-semibold uppercase tracking-[0.2em] text-accent-light">
