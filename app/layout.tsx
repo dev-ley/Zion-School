@@ -8,6 +8,9 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
 import "./globals.css";
 
+const SITE_URL = "https://zion-school-new.vercel.app/";
+const OG_IMAGE = "/og-image.png";
+
 const merriweather = Merriweather({
   variable: "--font-merriweather",
   subsets: ["latin"],
@@ -21,7 +24,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://zion-school-cpuq.vercel.app"),
+  metadataBase: new URL(SITE_URL),
 
   title: {
     default: "Zion School | Educação Cristã que Forma para a Vida",
@@ -45,11 +48,11 @@ export const metadata: Metadata = {
     title: "Zion School | Educação Cristã que Forma para a Vida",
     description:
       "O futuro começa com princípios eternos. Conheça a proposta educacional da Zion School.",
-    url: "https://zion-school-cpuq.vercel.app",
+    url: SITE_URL,
     siteName: "Zion School",
     images: [
       {
-        url: "/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: "Zion School - O futuro começa com princípios eternos.",
@@ -64,7 +67,7 @@ export const metadata: Metadata = {
     title: "Zion School | Educação Cristã que Forma para a Vida",
     description:
       "O futuro começa com princípios eternos. Conheça a proposta educacional da Zion School.",
-    images: ["/og-image.png"],
+    images: [OG_IMAGE],
   },
 
   robots: {
